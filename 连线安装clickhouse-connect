@@ -1,0 +1,29 @@
+步骤1：在有网络的环境中下载包
+bash
+# 创建下载目录
+mkdir clickhouse_connect_offline
+cd clickhouse_connect_offline
+
+# 下载 clickhouse-connect 及其所有依赖
+pip download clickhouse-connect
+
+# 或者指定版本下载
+pip download clickhouse-connect==0.7.7
+步骤2：将整个目录打包并转移到离线机器
+bash
+# 打包
+tar -czvf clickhouse_connect_offline.tar.gz clickhouse_connect_offline/
+
+# 或者使用zip
+zip -r clickhouse_connect_offline.zip clickhouse_connect_offline/
+步骤3：在离线机器上安装
+bash
+# 解压
+tar -xzvf clickhouse_connect_offline.tar.gz
+cd clickhouse_connect_offline
+
+# 安装所有下载的包
+pip install --no-index --find-links=. clickhouse-connect
+
+# 或者安装特定版本
+pip install --no-index --find-links=. clickhouse-connect==0.7.7

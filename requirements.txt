@@ -1,0 +1,20 @@
+clickhouse-connect>=0.7.0     # 推荐：轻量、无Java依赖
+# 或 clickhouse-driver>=0.2.0
+
+pandas>=2.0.0
+pydantic>=2.0.0               # 数据模型校验
+python-uuid>=1.0
+structlog>=23.0.0             # 结构化日志（可选）
+
+
+
+
+
+
+# 或者单独安装 clickhouse_connect
+pip install clickhouse-connect
+
+pip install clickhouse-driver
+
+# 安装 pydantic
+pip install pydantic

@@ -1,0 +1,113 @@
+2025-09-15 18:23:23 | INFO     | __main__ | 📌 模式: offset, 批次大小: 10,000,000
+2025-09-15 18:23:23 | INFO     | __main__ | 🚀 启动迁移任务（OFFSET 模式），每批 10,000,000 行
+2025-09-15 18:23:23 | ERROR    | __main__ | ❌ 执行失败: Code: 47.
+DB::Exception: Missing columns: 'ROWS' while processing query: 'SELECT ROWS FROM system.query_log WHERE type = 'QueryFinish' ORDER BY event_time DESC LIMIT 1', required columns: 'ROWS' 'type' 'event_time', maybe you meant: ['type','event_time']. Stack trace:
+
+0. DB::Exception::Exception(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, int, bool) @ 0xb37453a in /usr/bin/clickhouse
+1. DB::TreeRewriterResult::collectUsedColumns(std::__1::shared_ptr<DB::IAST> const&, bool) @ 0x15c7ade9 in /usr/bin/clickhouse
+2. DB::TreeRewriter::analyzeSelect(std::__1::shared_ptr<DB::IAST>&, DB::TreeRewriterResult&&, DB::SelectQueryOptions const&, std::__1::vector<DB::TableWithColumnNamesAndTypes, std::__1::allocator<DB::TableWithColumnNamesAndTypes> > const&, std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > > const&, std::__1::shared_ptr<DB::TableJoin>) const @ 0x15c7f46e in /usr/bin/clickhouse
+3. ? @ 0x15a945c4 in /usr/bin/clickhouse
+4. DB::InterpreterSelectQuery::InterpreterSelectQuery(std::__1::shared_ptr<DB::IAST> const&, std::__1::shared_ptr<DB::Context const>, std::__1::optional<DB::Pipe>, std::__1::shared_ptr<DB::IStorage> const&, DB::SelectQueryOptions const&, std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > > const&, std::__1::shared_ptr<DB::StorageInMemoryMetadata const> const&, std::__1::unordered_map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, DB::SubqueryForSet, std::__1::hash<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >, std::__1::equal_to<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const, DB::SubqueryForSet> > >, std::__1::unordered_map<DB::PreparedSetKey, std::__1::shared_ptr<DB::Set>, DB::PreparedSetKey::Hash, std::__1::equal_to<DB::PreparedSetKey>, std::__1::allocator<std::__1::pair<DB::PreparedSetKey const, std::__1::shared_ptr<DB::Set> > > >) @ 0x15a90b60 in /usr/bin/clickhouse
+5. DB::InterpreterSelectQuery::InterpreterSelectQuery(std::__1::shared_ptr<DB::IAST> const&, std::__1::shared_ptr<DB::Context const>, DB::SelectQueryOptions const&, std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > > const&) @ 0x15a8f042 in /usr/bin/clickhouse
+6. DB::InterpreterSelectWithUnionQuery::buildCurrentChildInterpreter(std::__1::shared_ptr<DB::IAST> const&, std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > > const&) @ 0x15aec6aa in /usr/bin/clickhouse
+7. DB::InterpreterSelectWithUnionQuery::InterpreterSelectWithUnionQuery(std::__1::shared_ptr<DB::IAST> const&, std::__1::shared_ptr<DB::Context const>, DB::SelectQueryOptions const&, std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > > const&) @ 0x15aea9d0 in /usr/bin/clickhouse
+8. DB::InterpreterFactory::get(std::__1::shared_ptr<DB::IAST>&, std::__1::shared_ptr<DB::Context>, DB::SelectQueryOptions const&) @ 0x15a35730 in /usr/bin/clickhouse
+9. ? @ 0x15d30ce1 in /usr/bin/clickhouse
+10. DB::executeQuery(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::shared_ptr<DB::Context>, bool, DB::QueryProcessingStage::Enum) @ 0x15d2eab5 in /usr/bin/clickhouse
+11. DB::TCPHandler::runImpl() @ 0x168b981a in /usr/bin/clickhouse
+12. DB::TCPHandler::run() @ 0x168c9179 in /usr/bin/clickhouse
+13. Poco::Net::TCPServerConnection::start() @ 0x19b8994f in /usr/bin/clickhouse
+14. Poco::Net::TCPServerDispatcher::run() @ 0x19b8bda1 in /usr/bin/clickhouse
+15. Poco::PooledThread::run() @ 0x19d48d69 in /usr/bin/clickhouse
+16. Poco::ThreadImpl::runnableEntry(void*) @ 0x19d460c0 in /usr/bin/clickhouse
+17. ? @ 0x8f1b in /usr/lib64/libpthread-2.28.so
+18. __clone @ 0xf833f in /usr/lib64/libc-2.28.so
+Traceback (most recent call last):
+  File "e:\wangxin-project\python\cluster_table_field\scripts\migrate_tables.py", line 130, in migrate_by_offset
+    affected = ck.client.execute("SELECT ROWS FROM system.query_log WHERE type = 'QueryFinish' ORDER BY event_time DESC LIMIT 1")[0][0]
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 386, in execute
+    columnar=columnar
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 581, in process_ordinary_query
+    columnar=columnar)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 212, in receive_result
+    return result.get_result()
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\result.py", line 50, in get_result
+    for packet in self.packet_generator:
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 228, in packet_generator
+    packet = self.receive_packet()
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 245, in receive_packet
+    raise packet.exception
+clickhouse_driver.errors.ServerException: Code: 47.
+DB::Exception: Missing columns: 'ROWS' while processing query: 'SELECT ROWS FROM system.query_log WHERE type = 'QueryFinish' ORDER BY event_time DESC LIMIT 1', required columns: 'ROWS' 'type' 'event_time', maybe you meant: ['type','event_time']. Stack trace:
+
+0. DB::Exception::Exception(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, int, bool) @ 0xb37453a in /usr/bin/clickhouse
+1. DB::TreeRewriterResult::collectUsedColumns(std::__1::shared_ptr<DB::IAST> const&, bool) @ 0x15c7ade9 in /usr/bin/clickhouse
+2. DB::TreeRewriter::analyzeSelect(std::__1::shared_ptr<DB::IAST>&, DB::TreeRewriterResult&&, DB::SelectQueryOptions const&, std::__1::vector<DB::TableWithColumnNamesAndTypes, std::__1::allocator<DB::TableWithColumnNamesAndTypes> > const&, std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > > const&, std::__1::shared_ptr<DB::TableJoin>) const @ 0x15c7f46e in /usr/bin/clickhouse
+3. ? @ 0x15a945c4 in /usr/bin/clickhouse
+4. DB::InterpreterSelectQuery::InterpreterSelectQuery(std::__1::shared_ptr<DB::IAST> const&, std::__1::shared_ptr<DB::Context const>, std::__1::optional<DB::Pipe>, std::__1::shared_ptr<DB::IStorage> const&, DB::SelectQueryOptions const&, std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > > const&, std::__1::shared_ptr<DB::StorageInMemoryMetadata const> const&, std::__1::unordered_map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, DB::SubqueryForSet, std::__1::hash<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >, std::__1::equal_to<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > >, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const, DB::SubqueryForSet> > >, std::__1::unordered_map<DB::PreparedSetKey, std::__1::shared_ptr<DB::Set>, DB::PreparedSetKey::Hash, std::__1::equal_to<DB::PreparedSetKey>, std::__1::allocator<std::__1::pair<DB::PreparedSetKey const, std::__1::shared_ptr<DB::Set> > > >) @ 0x15a90b60 in /usr/bin/clickhouse
+5. DB::InterpreterSelectQuery::InterpreterSelectQuery(std::__1::shared_ptr<DB::IAST> const&, std::__1::shared_ptr<DB::Context const>, DB::SelectQueryOptions const&, std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > > const&) @ 0x15a8f042 in /usr/bin/clickhouse
+6. DB::InterpreterSelectWithUnionQuery::buildCurrentChildInterpreter(std::__1::shared_ptr<DB::IAST> const&, std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > > const&) @ 0x15aec6aa in /usr/bin/clickhouse
+7. DB::InterpreterSelectWithUnionQuery::InterpreterSelectWithUnionQuery(std::__1::shared_ptr<DB::IAST> const&, std::__1::shared_ptr<DB::Context const>, DB::SelectQueryOptions const&, std::__1::vector<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >, std::__1::allocator<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > > > const&) @ 0x15aea9d0 in /usr/bin/clickhouse
+8. DB::InterpreterFactory::get(std::__1::shared_ptr<DB::IAST>&, std::__1::shared_ptr<DB::Context>, DB::SelectQueryOptions const&) @ 0x15a35730 in /usr/bin/clickhouse
+9. ? @ 0x15d30ce1 in /usr/bin/clickhouse
+10. DB::executeQuery(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, std::__1::shared_ptr<DB::Context>, bool, DB::QueryProcessingStage::Enum) @ 0x15d2eab5 in /usr/bin/clickhouse
+11. DB::TCPHandler::runImpl() @ 0x168b981a in /usr/bin/clickhouse
+12. DB::TCPHandler::run() @ 0x168c9179 in /usr/bin/clickhouse
+13. Poco::Net::TCPServerConnection::start() @ 0x19b8994f in /usr/bin/clickhouse
+14. Poco::Net::TCPServerDispatcher::run() @ 0x19b8bda1 in /usr/bin/clickhouse
+15. Poco::PooledThread::run() @ 0x19d48d69 in /usr/bin/clickhouse
+16. Poco::ThreadImpl::runnableEntry(void*) @ 0x19d460c0 in /usr/bin/clickhouse
+17. ? @ 0x8f1b in /usr/lib64/libpthread-2.28.so
+18. __clone @ 0xf833f in /usr/lib64/libc-2.28.so
+
+2025-09-15 18:23:23 | INFO     | __main__ | ⏱️ 任务总耗时: 00:00:00.07 (HH:MM:SS.sss)
+2025-09-15 18:25:42 | INFO     | __main__ | 📌 模式: offset, 批次大小: 10,000,000
+2025-09-15 18:25:42 | INFO     | __main__ | 🚀 启动迁移任务（OFFSET 模式），每批 10,000,000 行
+2025-09-15 18:25:42 | INFO     | __main__ | ✅ 批次完成 | OFFSET=0 | 写入 10,000,000 行 | 耗时: 0.03s
+2025-09-15 18:25:42 | INFO     | __main__ | ⏱️ 任务总耗时: 00:00:00.03 (HH:MM:SS.sss)
+2025-09-15 18:26:54 | INFO     | __main__ | 📌 模式: offset, 批次大小: 10,000,000
+2025-09-15 18:26:54 | INFO     | __main__ | 🚀 启动迁移任务（OFFSET 模式），每批 10,000,000 行
+2025-09-15 18:26:54 | INFO     | __main__ | ✅ 批次完成 | OFFSET=0 | 写入 10,000,000 行 | 耗时: 0.02s
+2025-09-15 18:26:54 | INFO     | __main__ | ✅ 批次完成 | OFFSET=10,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:26:54 | INFO     | __main__ | ✅ 批次完成 | OFFSET=20,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:26:54 | INFO     | __main__ | ✅ 批次完成 | OFFSET=30,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:26:54 | INFO     | __main__ | ✅ 批次完成 | OFFSET=40,000,000 | 写入 10,000,000 行 | 耗时: 0.02s
+2025-09-15 18:26:54 | INFO     | __main__ | ✅ 批次完成 | OFFSET=50,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:26:54 | INFO     | __main__ | ✅ 批次完成 | OFFSET=60,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:26:54 | INFO     | __main__ | ✅ 批次完成 | OFFSET=70,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:26:54 | INFO     | __main__ | ✅ 批次完成 | OFFSET=80,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:26:54 | INFO     | __main__ | ✅ 批次完成 | OFFSET=90,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:26:54 | INFO     | __main__ | ✅ 批次完成 | OFFSET=100,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:26:54 | INFO     | __main__ | ✅ 批次完成 | OFFSET=110,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:26:54 | INFO     | __main__ | 🎉 所有数据已迁移完毕。
+2025-09-15 18:26:54 | INFO     | __main__ | 🏁 迁移完成，总计处理 0 行，总耗时: 0.14s
+2025-09-15 18:26:54 | INFO     | __main__ | ⏱️ 任务总耗时: 00:00:00.14 (HH:MM:SS.sss)
+2025-09-15 18:27:44 | INFO     | __main__ | 📌 模式: offset, 批次大小: 10,000,000
+2025-09-15 18:27:44 | INFO     | __main__ | 🚀 启动迁移任务（OFFSET 模式），每批 10,000,000 行
+2025-09-15 18:27:44 | INFO     | __main__ | ✅ 批次完成 | OFFSET=0 | 写入 10,000,000 行 | 耗时: 0.02s
+2025-09-15 18:27:44 | INFO     | __main__ | ✅ 批次完成 | OFFSET=10,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:27:44 | INFO     | __main__ | ✅ 批次完成 | OFFSET=20,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:27:44 | INFO     | __main__ | ✅ 批次完成 | OFFSET=30,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:27:44 | INFO     | __main__ | ✅ 批次完成 | OFFSET=40,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:27:44 | INFO     | __main__ | ✅ 批次完成 | OFFSET=50,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:27:44 | INFO     | __main__ | ✅ 批次完成 | OFFSET=60,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:27:44 | INFO     | __main__ | ✅ 批次完成 | OFFSET=70,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:27:44 | INFO     | __main__ | ✅ 批次完成 | OFFSET=80,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:27:44 | INFO     | __main__ | ✅ 批次完成 | OFFSET=90,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:27:44 | INFO     | __main__ | ✅ 批次完成 | OFFSET=100,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:27:44 | INFO     | __main__ | ✅ 批次完成 | OFFSET=110,000,000 | 写入 10,000,000 行 | 耗时: 0.01s
+2025-09-15 18:27:44 | INFO     | __main__ | 🎉 所有数据已迁移完毕。
+2025-09-15 18:27:44 | INFO     | __main__ | 🏁 迁移完成，总计处理 0 行，总耗时: 0.14s
+2025-09-15 18:27:44 | INFO     | __main__ | ⏱️ 任务总耗时: 00:00:00.14 (HH:MM:SS.sss)
+2025-09-15 18:28:34 | INFO     | __main__ | 📌 模式: cursor, 批次大小: 10,000,000
+2025-09-15 18:28:34 | INFO     | __main__ | 🚀 启动迁移任务（游标模式），每批聚合 10,000,000 个逻辑表
+2025-09-15 18:28:34 | INFO     | __main__ | ✅ 游标批次完成 | 影响 0 逻辑表 | 累计 0
+2025-09-15 18:28:34 | INFO     | __main__ | 🎉 所有数据已迁移完毕。
+2025-09-15 18:28:34 | INFO     | __main__ | 🏁 迁移完成，总计处理 0 个逻辑表，总耗时: 0.05s
+2025-09-15 18:28:34 | INFO     | __main__ | ⏱️ 任务总耗时: 00:00:00.05 (HH:MM:SS.sss)
+2025-09-15 18:31:17 | INFO     | __main__ | 📌 模式: cursor, 批次大小: 10,000,000
+2025-09-15 18:31:17 | INFO     | __main__ | 🚀 启动迁移任务（游标模式），每批聚合 10,000,000 个逻辑表
+2025-09-15 18:31:17 | INFO     | __main__ | ✅ 游标批次完成 | 影响 0 逻辑表 | 累计 0
+2025-09-15 18:31:17 | INFO     | __main__ | 🎉 所有数据已迁移完毕。
+2025-09-15 18:31:17 | INFO     | __main__ | 🏁 迁移完成，总计处理 0 个逻辑表，总耗时: 0.04s
+2025-09-15 18:31:17 | INFO     | __main__ | ⏱️ 任务总耗时: 00:00:00.04 (HH:MM:SS.sss)
