@@ -1,0 +1,62 @@
+
+-- 请求体
+{
+    "name": "云化统一信息平台一期流程",
+    "typeId": "301",
+    "repositoryId": "1c2b4495c6f56aa84f4113eba3dca5ed",
+    "protocolInfo": [
+        {
+            "protocolId": "22",
+            "protocolType": "POSTGRESQL",
+            "protocolPort": "5432"
+        }
+    ],
+    "businessId": "2",
+    "masterId": null,
+    "masterName": null,
+    "ip": "10.99.187.68",
+    "content": {
+        "db_name": "云化统一信息平台(一期流程)",
+        "enable_pre_scan": null,
+        "enable_config_check": false
+    },
+    "adminUserName": "basicframe",
+    "adminAcctPwd": "6896caa66d380dc895b899cbbfc1582274509ccf44365fa039ac76cf45f660d4af80abb44b01b696ad0077f63f532118cfbcf295a401b814dde2f5190fa7863354e70c1bf2d04e243af235277e54d9d106c9267f1c5aadf15947790750c60d0da2eb55462c075c82b059",
+    "deptName": null,
+    "ocbs": "云化统一信息平台(一期流程)",
+    "levelId": null
+}
+
+
+
+-- 新增资源接口
+
+curl --location --request POST 'http://localhost:28082/resource-management/api/v1/resource' \
+--header 'Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjIwMTg4MTU4NTQsInVzZXJJZCI6IjEiLCJpYXQiOjE2MTg4MTYyNTQsInVzZXJuYW1lIjoiYWRtaW4ifQ.3xWRPFvK9YpTl_hhujleTXMoagA089sIUT9RamTOqCg' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+  "name": "test",
+  "typeId": "301",
+  "repositoryId": "1c2b4495c6f56aa84f4113eba3dca5ed",
+  "protocolInfo": [
+    {
+      "protocolId": "22",
+      "protocolType": "POSTGRESQL",
+      "protocolPort": "5432"
+    }
+  ],
+  "businessId": "2",
+  "masterId": null,
+  "masterName": null,
+  "ip": "172.16.121.44",
+  "content": {
+    "db_name": "user",
+    "enable_pre_scan": null,
+    "enable_config_check": false
+  },
+  "adminUserName": "basicframe",
+  "adminAcctPwd": "TrfIhKg#76",
+  "deptName": null,
+  "ocbs": null,
+  "levelId": null
+}'

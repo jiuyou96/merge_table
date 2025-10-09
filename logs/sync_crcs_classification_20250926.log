@@ -1,0 +1,541 @@
+2025-09-26 15:54:50 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['移动测试数据', '试点数据lh34']
+2025-09-26 15:54:50 | CRITICAL | __main__ | ❌ 脚本启动失败: name 'POSTGRES_SCHEMA' is not defined
+Traceback (most recent call last):
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 420, in <module>
+    main(bus_systems)
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 375, in main
+    pg = PostgresClient()  # 假设已封装 connect/query 方法
+  File "e:\wangxin-project\python\cluster_table_field\clients\postgres_client.py", line 41, in __init__
+    self.schema = schema or POSTGRES_SCHEMA
+NameError: name 'POSTGRES_SCHEMA' is not defined
+2025-09-26 15:54:50 | INFO     | __main__ | 🔚 脚本总耗时: 0.00 秒
+2025-09-26 15:55:51 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['移动测试数据', '试点数据lh34']
+2025-09-26 15:55:51 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.05s）
+2025-09-26 15:55:51 | INFO     | __main__ | 🚀 开始同步业务系统: 移动测试数据
+2025-09-26 15:55:51 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '移动测试数据' 的分类分级数据...
+2025-09-26 15:55:51 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 0.01s
+2025-09-26 15:55:51 | WARNING  | __main__ | 🟡 业务系统 移动测试数据 在 PG 中无数据，跳过
+2025-09-26 15:55:51 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 15:55:51 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 15:55:51 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 0.00s
+2025-09-26 15:55:51 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 15:55:51 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 0 条字段记录。
+2025-09-26 15:55:51 | INFO     | __main__ | 🔚 脚本总耗时: 0.10 秒
+2025-09-26 16:12:15 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 16:12:15 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.03s）
+2025-09-26 16:12:15 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 16:12:15 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 16:12:15 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 0.06s
+2025-09-26 16:12:15 | WARNING  | __main__ | 🟡 业务系统 cp_0gj5lj 在 PG 中无数据，跳过
+2025-09-26 16:12:15 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 16:12:15 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 16:12:15 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 0.01s
+2025-09-26 16:12:15 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 16:12:15 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 0 条字段记录。
+2025-09-26 16:12:15 | INFO     | __main__ | 🔚 脚本总耗时: 0.17 秒
+2025-09-26 16:13:38 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 16:13:38 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.03s）
+2025-09-26 16:13:38 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 16:13:42 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 16:14:31 | INFO     | __main__ | ✅ PG 查询完成，获取 102 条字段记录，耗时: 48.51s
+2025-09-26 16:14:44 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 102 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 16:15:14 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 16:15:30 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 16:16:10 | INFO     | __main__ | ✅ 批量查询完成，命中 0 条，总耗时: 90.74s，平均 0 条/秒
+2025-09-26 16:16:13 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 16:16:23 | ERROR    | __main__ | ❌ 同步失败 [cp_0gj5lj]: 'bus_system'
+Traceback (most recent call last):
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 396, in main
+    updates = merge_and_prepare_updates(crcs_data, original_map)
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 259, in merge_and_prepare_updates
+    key = (rec["bus_system"], rec["db_name"], rec["db_ip"], rec["table_name"], rec["field_name"])
+KeyError: 'bus_system'
+2025-09-26 16:16:23 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 16:16:25 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 16:16:27 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 1.57s
+2025-09-26 16:16:27 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 16:16:27 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 0 条字段记录。
+2025-09-26 16:16:27 | INFO     | __main__ | 🔚 脚本总耗时: 168.70 秒
+2025-09-26 16:17:31 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 16:17:31 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.01s）
+2025-09-26 16:17:31 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 16:17:33 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 16:17:34 | INFO     | __main__ | ✅ PG 查询完成，获取 102 条字段记录，耗时: 0.97s
+2025-09-26 16:17:35 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 102 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 16:17:39 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 16:17:39 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 16:17:39 | INFO     | __main__ | ✅ 批量查询完成，命中 0 条，总耗时: 4.50s，平均 0 条/秒
+2025-09-26 16:17:45 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 16:17:52 | ERROR    | __main__ | ❌ 同步失败 [cp_0gj5lj]: 'field_id'
+Traceback (most recent call last):
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 396, in main
+    updates = merge_and_prepare_updates(crcs_data, original_map)
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 264, in merge_and_prepare_updates
+    "field_id": orig["field_id"],
+KeyError: 'field_id'
+2025-09-26 16:17:52 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 16:18:26 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 16:18:27 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 1.04s
+2025-09-26 16:18:27 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 16:18:27 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 0 条字段记录。
+2025-09-26 16:18:27 | INFO     | __main__ | 🔚 脚本总耗时: 56.44 秒
+2025-09-26 16:18:35 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 16:18:35 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.01s）
+2025-09-26 16:18:35 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 16:18:42 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 16:18:44 | INFO     | __main__ | ✅ PG 查询完成，获取 102 条字段记录，耗时: 1.72s
+2025-09-26 16:18:48 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 102 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 16:18:50 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 16:18:50 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 16:18:50 | INFO     | __main__ | ✅ 批量查询完成，命中 0 条，总耗时: 1.83s，平均 0 条/秒
+2025-09-26 16:18:54 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 16:19:21 | ERROR    | __main__ | ❌ 同步失败 [cp_0gj5lj]: 'field_id'
+Traceback (most recent call last):
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 396, in main
+    updates = merge_and_prepare_updates(crcs_data, original_map)
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 264, in merge_and_prepare_updates
+    "field_id": orig["field_id"],
+KeyError: 'field_id'
+2025-09-26 16:19:21 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 16:19:22 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 16:19:23 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 1.00s
+2025-09-26 16:19:23 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 16:19:23 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 0 条字段记录。
+2025-09-26 16:19:23 | INFO     | __main__ | 🔚 脚本总耗时: 47.98 秒
+2025-09-26 16:19:28 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 16:19:28 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.03s）
+2025-09-26 16:19:28 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 16:19:30 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 16:19:32 | INFO     | __main__ | ✅ PG 查询完成，获取 102 条字段记录，耗时: 1.51s
+2025-09-26 16:19:34 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 102 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 16:19:35 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 16:19:35 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 16:19:35 | INFO     | __main__ | ✅ 批量查询完成，命中 0 条，总耗时: 1.07s，平均 0 条/秒
+2025-09-26 16:19:38 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 16:19:57 | ERROR    | __main__ | ❌ 同步失败 [cp_0gj5lj]: 'field_id'
+Traceback (most recent call last):
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 396, in main
+    updates = merge_and_prepare_updates(crcs_data, original_map)
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 264, in merge_and_prepare_updates
+    "field_id": orig["field_id"],
+KeyError: 'field_id'
+2025-09-26 16:19:57 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 16:19:59 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 16:20:01 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 1.78s
+2025-09-26 16:20:01 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 16:20:01 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 0 条字段记录。
+2025-09-26 16:20:01 | INFO     | __main__ | 🔚 脚本总耗时: 32.90 秒
+2025-09-26 16:21:25 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 16:21:25 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.03s）
+2025-09-26 16:21:25 | INFO     | __main__ | ================================
+2025-09-26 16:21:25 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 16:21:28 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 16:21:29 | INFO     | __main__ | ✅ PG 查询完成，获取 102 条字段记录，耗时: 0.74s
+2025-09-26 16:21:30 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 102 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 16:21:34 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 16:21:34 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 16:21:34 | INFO     | __main__ | ✅ 批量查询完成，命中 0 条，总耗时: 4.43s，平均 0 条/秒
+2025-09-26 16:21:37 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 16:21:40 | ERROR    | __main__ | ❌ 同步失败 [cp_0gj5lj]: 'field_id'
+Traceback (most recent call last):
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 397, in main
+    updates = merge_and_prepare_updates(crcs_data, original_map)
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 264, in merge_and_prepare_updates
+    "field_id": orig["field_id"],
+KeyError: 'field_id'
+2025-09-26 16:21:40 | INFO     | __main__ | ================================
+2025-09-26 16:21:40 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 16:24:01 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 16:24:01 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.01s）
+2025-09-26 16:24:01 | INFO     | __main__ | ================================
+2025-09-26 16:24:01 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 16:24:03 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 16:24:04 | INFO     | __main__ | ✅ PG 查询完成，获取 102 条字段记录，耗时: 0.68s
+2025-09-26 16:24:05 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 102 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 16:24:06 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 16:24:06 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 16:24:06 | INFO     | __main__ | ✅ 批量查询完成，命中 0 条，总耗时: 1.24s，平均 0 条/秒
+2025-09-26 16:24:06 | WARNING  | __main__ | 🟡 业务系统 cp_0gj5lj 在 CK 中无数据，跳过
+2025-09-26 16:24:06 | INFO     | __main__ | ================================
+2025-09-26 16:24:06 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 16:24:11 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 16:24:17 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 6.30s
+2025-09-26 16:24:17 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 16:24:17 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 0 条字段记录。
+2025-09-26 16:24:17 | INFO     | __main__ | 🔚 脚本总耗时: 16.26 秒
+2025-09-26 16:27:23 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 16:27:23 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.01s）
+2025-09-26 16:27:23 | INFO     | __main__ | ================================
+2025-09-26 16:27:23 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 16:27:36 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 16:27:38 | INFO     | __main__ | ✅ PG 查询完成，获取 92 条字段记录，耗时: 1.59s
+2025-09-26 16:27:39 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 92 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 16:27:40 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 16:27:40 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 16:27:40 | INFO     | __main__ | ✅ 批量查询完成，命中 0 条，总耗时: 1.08s，平均 0 条/秒
+2025-09-26 16:27:40 | WARNING  | __main__ | 🟡 业务系统 cp_0gj5lj 在 CK 中无数据，跳过
+2025-09-26 16:27:40 | INFO     | __main__ | ================================
+2025-09-26 16:27:40 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 16:27:48 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 16:27:49 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 0.88s
+2025-09-26 16:27:49 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 16:27:49 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 0 条字段记录。
+2025-09-26 16:27:49 | INFO     | __main__ | 🔚 脚本总耗时: 25.39 秒
+2025-09-26 16:38:18 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 16:38:18 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.01s）
+2025-09-26 16:38:18 | INFO     | __main__ | ================================
+2025-09-26 16:38:18 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 16:38:28 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 16:38:29 | INFO     | __main__ | ✅ PG 查询完成，获取 92 条字段记录，耗时: 1.12s
+2025-09-26 16:38:34 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 92 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 16:38:36 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 16:38:39 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 16:39:12 | INFO     | __main__ | ✅ 批量查询完成，命中 5 条，总耗时: 38.04s，平均 0 条/秒
+2025-09-26 16:39:15 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 16:41:11 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 16:41:11 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.03s）
+2025-09-26 16:41:11 | INFO     | __main__ | ================================
+2025-09-26 16:41:11 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 16:41:47 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 16:41:48 | INFO     | __main__ | ✅ PG 查询完成，获取 92 条字段记录，耗时: 1.93s
+2025-09-26 16:41:57 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 92 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 16:41:58 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 16:41:58 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 16:41:58 | INFO     | __main__ | ✅ 批量查询完成，命中 5 条，总耗时: 1.07s，平均 5 条/秒
+2025-09-26 16:42:03 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 16:42:27 | INFO     | __main__ | ✅ 合并完成，共 0 条，未命中原始记录: 92，耗时: 23.65s
+2025-09-26 16:42:48 | INFO     | __main__ | 🟡 无更新数据，跳过写入。
+2025-09-26 16:42:48 | INFO     | __main__ | ✅ 业务系统 'cp_0gj5lj' 同步完成，处理 0 条记录
+2025-09-26 16:42:48 | INFO     | __main__ | ================================================================
+2025-09-26 16:42:48 | INFO     | __main__ | ================================
+2025-09-26 16:42:48 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 16:42:55 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 16:42:59 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 3.66s
+2025-09-26 16:42:59 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 16:42:59 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 0 条字段记录。
+2025-09-26 16:42:59 | INFO     | __main__ | 🔚 脚本总耗时: 107.33 秒
+2025-09-26 16:44:37 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 16:44:37 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.03s）
+2025-09-26 16:44:37 | INFO     | __main__ | ================================
+2025-09-26 16:44:37 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 16:44:37 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 16:44:37 | INFO     | __main__ | ✅ PG 查询完成，获取 92 条字段记录，耗时: 0.02s
+2025-09-26 16:44:37 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 92 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 16:44:46 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 16:44:46 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 16:44:46 | INFO     | __main__ | ✅ 批量查询完成，命中 5 条，总耗时: 9.64s，平均 1 条/秒
+2025-09-26 16:44:46 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 16:44:46 | INFO     | __main__ | ✅ 合并完成，共 0 条，未命中原始记录: 92，耗时: 0.00s
+2025-09-26 16:44:56 | INFO     | __main__ | 🟡 无更新数据，跳过写入。
+2025-09-26 16:44:56 | INFO     | __main__ | ✅ 业务系统 'cp_0gj5lj' 同步完成，处理 0 条记录
+2025-09-26 16:44:56 | INFO     | __main__ | ================================================================
+2025-09-26 16:44:56 | INFO     | __main__ | ================================
+2025-09-26 16:44:56 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 16:44:56 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 16:44:56 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 0.26s
+2025-09-26 16:44:56 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 16:44:56 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 0 条字段记录。
+2025-09-26 16:44:56 | INFO     | __main__ | 🔚 脚本总耗时: 19.63 秒
+2025-09-26 16:45:02 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 16:45:02 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.03s）
+2025-09-26 16:45:02 | INFO     | __main__ | ================================
+2025-09-26 16:45:02 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 16:45:02 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 16:45:02 | INFO     | __main__ | ✅ PG 查询完成，获取 92 条字段记录，耗时: 0.02s
+2025-09-26 16:45:02 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 92 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 16:45:02 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 16:45:02 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 16:45:02 | INFO     | __main__ | ✅ 批量查询完成，命中 5 条，总耗时: 0.10s，平均 50 条/秒
+2025-09-26 16:45:02 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 16:50:25 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 16:50:25 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.03s）
+2025-09-26 16:50:25 | INFO     | __main__ | ================================
+2025-09-26 16:50:25 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 16:50:25 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 16:50:25 | INFO     | __main__ | ✅ PG 查询完成，获取 92 条字段记录，耗时: 0.02s
+2025-09-26 16:50:25 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 92 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 16:50:25 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 16:50:25 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 16:50:25 | INFO     | __main__ | ✅ 批量查询完成，命中 5 条，总耗时: 0.11s，平均 47 条/秒
+2025-09-26 16:50:25 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 16:50:25 | ERROR    | __main__ | ❌ 同步失败 [cp_0gj5lj]: 'ip'
+Traceback (most recent call last):
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 406, in main
+    updates = merge_and_prepare_updates(crcs_data, original_map)
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 264, in merge_and_prepare_updates
+    key = (rec["db_name"], rec["ip"], rec["table_name"], rec["field_name"])
+KeyError: 'ip'
+2025-09-26 16:50:25 | INFO     | __main__ | ================================
+2025-09-26 16:50:25 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 16:50:25 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 16:50:26 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 0.25s
+2025-09-26 16:50:26 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 16:50:26 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 0 条字段记录。
+2025-09-26 16:50:26 | INFO     | __main__ | 🔚 脚本总耗时: 0.45 秒
+2025-09-26 16:57:38 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 16:57:38 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.01s）
+2025-09-26 16:57:38 | INFO     | __main__ | ================================
+2025-09-26 16:57:38 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 16:57:38 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 16:57:38 | INFO     | __main__ | ✅ PG 查询完成，获取 92 条字段记录，耗时: 0.28s
+2025-09-26 16:57:38 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 92 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 16:57:38 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 16:57:38 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 16:57:38 | INFO     | __main__ | ✅ 批量查询完成，命中 0 条，总耗时: 0.02s，平均 0 条/秒
+2025-09-26 16:57:38 | WARNING  | __main__ | 🟡 业务系统 cp_0gj5lj 在 CK 中无数据，跳过
+2025-09-26 16:57:38 | INFO     | __main__ | ================================
+2025-09-26 16:57:38 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 16:57:38 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 16:57:39 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 0.25s
+2025-09-26 16:57:39 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 16:57:39 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 0 条字段记录。
+2025-09-26 16:57:39 | INFO     | __main__ | 🔚 脚本总耗时: 0.58 秒
+2025-09-26 16:57:57 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 16:57:57 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.03s）
+2025-09-26 16:57:57 | INFO     | __main__ | ================================
+2025-09-26 16:57:57 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 16:57:57 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 16:57:57 | INFO     | __main__ | ✅ PG 查询完成，获取 92 条字段记录，耗时: 0.29s
+2025-09-26 16:57:57 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 92 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 17:00:43 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 17:00:43 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.03s）
+2025-09-26 17:00:43 | INFO     | __main__ | ================================
+2025-09-26 17:00:43 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 17:00:43 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 17:00:43 | INFO     | __main__ | ✅ PG 查询完成，获取 92 条字段记录，耗时: 0.30s
+2025-09-26 17:00:43 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 92 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 17:01:20 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 17:01:20 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 17:01:20 | INFO     | __main__ | ✅ 批量查询完成，命中 5 条，总耗时: 36.91s，平均 0 条/秒
+2025-09-26 17:01:20 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 17:02:16 | INFO     | __main__ | ✅ 合并完成，共 5 条，未命中原始记录: 87，耗时: 56.02s
+2025-09-26 17:02:40 | INFO     | __main__ | 📥 正在批量插入 5 条更新记录...
+2025-09-26 17:02:41 | ERROR    | __main__ | ❌ 批量插入失败（已写入 0）: 'str' object has no attribute 'tzinfo'
+Traceback (most recent call last):
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 369, in batch_insert_updates
+    ck.client.execute(INSERT_SQL, chunk, columnar=True, types_check=False)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 379, in execute
+    columnar=columnar
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 608, in process_insert_query
+    types_check=types_check, columnar=columnar)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 660, in send_data
+    self.connection.send_data(block)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\connection.py", line 688, in send_data
+    self.block_out.write(block)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\streams\native.py", line 49, in write
+    self.fout, types_check=block.types_check)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\service.py", line 167, in write_column
+    column.write_data(items, buf)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\base.py", line 145, in write_data
+    self._write_data(items, buf)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\base.py", line 148, in _write_data
+    prepared = self.prepare_items(items)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\base.py", line 137, in prepare_items
+    self.before_write_items(items, nulls_map=nulls_map)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\datetimecolumn.py", line 74, in before_write_items
+    if item.tzinfo is None:
+AttributeError: 'str' object has no attribute 'tzinfo'
+2025-09-26 17:02:41 | ERROR    | __main__ | ❌ 同步失败 [cp_0gj5lj]: 'str' object has no attribute 'tzinfo'
+Traceback (most recent call last):
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 412, in main
+    batch_insert_updates(ck, updates)
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 369, in batch_insert_updates
+    ck.client.execute(INSERT_SQL, chunk, columnar=True, types_check=False)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 379, in execute
+    columnar=columnar
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 608, in process_insert_query
+    types_check=types_check, columnar=columnar)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 660, in send_data
+    self.connection.send_data(block)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\connection.py", line 688, in send_data
+    self.block_out.write(block)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\streams\native.py", line 49, in write
+    self.fout, types_check=block.types_check)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\service.py", line 167, in write_column
+    column.write_data(items, buf)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\base.py", line 145, in write_data
+    self._write_data(items, buf)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\base.py", line 148, in _write_data
+    prepared = self.prepare_items(items)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\base.py", line 137, in prepare_items
+    self.before_write_items(items, nulls_map=nulls_map)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\datetimecolumn.py", line 74, in before_write_items
+    if item.tzinfo is None:
+AttributeError: 'str' object has no attribute 'tzinfo'
+2025-09-26 17:02:41 | INFO     | __main__ | ================================
+2025-09-26 17:02:41 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 17:02:41 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 17:02:41 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 0.26s
+2025-09-26 17:02:41 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 17:02:41 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 0 条字段记录。
+2025-09-26 17:02:41 | INFO     | __main__ | 🔚 脚本总耗时: 118.32 秒
+2025-09-26 17:13:48 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 17:13:48 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.01s）
+2025-09-26 17:13:48 | INFO     | __main__ | ================================
+2025-09-26 17:13:48 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 17:13:48 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 17:13:48 | INFO     | __main__ | ✅ PG 查询完成，获取 92 条字段记录，耗时: 0.29s
+2025-09-26 17:13:48 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 92 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 17:13:50 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 17:13:50 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 17:13:50 | INFO     | __main__ | ✅ 批量查询完成，命中 5 条，总耗时: 1.84s，平均 3 条/秒
+2025-09-26 17:13:50 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 17:13:56 | INFO     | __main__ | ✅ 合并完成，共 5 条，未命中原始记录: 87，耗时: 5.96s
+2025-09-26 17:13:58 | INFO     | __main__ | 📥 正在批量插入 5 条更新记录...
+2025-09-26 17:13:58 | ERROR    | __main__ | ❌ 批量插入失败（已写入 0）: 'str' object has no attribute 'tzinfo'
+Traceback (most recent call last):
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 369, in batch_insert_updates
+    ck.client.execute(INSERT_SQL, chunk, columnar=True, types_check=False)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 379, in execute
+    columnar=columnar
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 608, in process_insert_query
+    types_check=types_check, columnar=columnar)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 660, in send_data
+    self.connection.send_data(block)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\connection.py", line 688, in send_data
+    self.block_out.write(block)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\streams\native.py", line 49, in write
+    self.fout, types_check=block.types_check)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\service.py", line 167, in write_column
+    column.write_data(items, buf)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\base.py", line 145, in write_data
+    self._write_data(items, buf)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\base.py", line 148, in _write_data
+    prepared = self.prepare_items(items)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\base.py", line 137, in prepare_items
+    self.before_write_items(items, nulls_map=nulls_map)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\datetimecolumn.py", line 74, in before_write_items
+    if item.tzinfo is None:
+AttributeError: 'str' object has no attribute 'tzinfo'
+2025-09-26 17:13:58 | ERROR    | __main__ | ❌ 同步失败 [cp_0gj5lj]: 'str' object has no attribute 'tzinfo'
+Traceback (most recent call last):
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 412, in main
+    batch_insert_updates(ck, updates)
+  File "e:\wangxin-project\python\cluster_table_field\scripts\sync_crcs_classification.py", line 369, in batch_insert_updates
+    ck.client.execute(INSERT_SQL, chunk, columnar=True, types_check=False)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 379, in execute
+    columnar=columnar
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 608, in process_insert_query
+    types_check=types_check, columnar=columnar)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\client.py", line 660, in send_data
+    self.connection.send_data(block)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\connection.py", line 688, in send_data
+    self.block_out.write(block)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\streams\native.py", line 49, in write
+    self.fout, types_check=block.types_check)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\service.py", line 167, in write_column
+    column.write_data(items, buf)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\base.py", line 145, in write_data
+    self._write_data(items, buf)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\base.py", line 148, in _write_data
+    prepared = self.prepare_items(items)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\base.py", line 137, in prepare_items
+    self.before_write_items(items, nulls_map=nulls_map)
+  File "d:\wangxin\software\work\anaconda\install\lib\site-packages\clickhouse_driver\columns\datetimecolumn.py", line 74, in before_write_items
+    if item.tzinfo is None:
+AttributeError: 'str' object has no attribute 'tzinfo'
+2025-09-26 17:13:58 | INFO     | __main__ | ================================
+2025-09-26 17:13:58 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 17:13:58 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 17:13:58 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 0.26s
+2025-09-26 17:13:58 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 17:13:58 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 0 条字段记录。
+2025-09-26 17:13:58 | INFO     | __main__ | 🔚 脚本总耗时: 10.17 秒
+2025-09-26 17:26:10 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 17:26:10 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.03s）
+2025-09-26 17:26:10 | INFO     | __main__ | ================================
+2025-09-26 17:26:10 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 17:26:10 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 17:26:11 | INFO     | __main__ | ✅ PG 查询完成，获取 92 条字段记录，耗时: 0.29s
+2025-09-26 17:26:11 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 92 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 17:26:16 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 17:26:16 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 17:26:16 | INFO     | __main__ | ✅ 批量查询完成，命中 5 条，总耗时: 5.20s，平均 1 条/秒
+2025-09-26 17:26:16 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 17:26:16 | INFO     | __main__ | ✅ 合并完成，共 5 条，未命中原始记录: 87，耗时: 0.00s
+2025-09-26 17:26:24 | INFO     | __main__ | 📥 正在批量插入 5 条更新记录...
+2025-09-26 17:26:24 | INFO     | __main__ | ✅ 批量插入成功，5 条，耗时: 0.03s (197 条/秒)
+2025-09-26 17:26:24 | INFO     | __main__ | ✅ 业务系统 'cp_0gj5lj' 同步完成，处理 5 条记录
+2025-09-26 17:26:24 | INFO     | __main__ | ================================================================
+2025-09-26 17:26:24 | INFO     | __main__ | ================================
+2025-09-26 17:26:24 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 17:26:24 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 17:26:25 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 0.28s
+2025-09-26 17:26:25 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 17:26:25 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 5 条字段记录。
+2025-09-26 17:26:25 | INFO     | __main__ | 🔚 脚本总耗时: 14.21 秒
+2025-09-26 17:35:00 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 17:35:00 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.03s）
+2025-09-26 17:35:00 | INFO     | __main__ | ================================
+2025-09-26 17:35:00 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 17:35:00 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 17:35:00 | INFO     | __main__ | ✅ PG 查询完成，获取 92 条字段记录，耗时: 0.29s
+2025-09-26 17:35:00 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 92 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 17:35:00 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 17:35:00 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 17:35:01 | INFO     | __main__ | ✅ 批量查询完成，命中 5 条，总耗时: 0.10s，平均 49 条/秒
+2025-09-26 17:35:01 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 17:35:01 | INFO     | __main__ | ✅ 合并完成，共 5 条，未命中原始记录: 87，耗时: 0.00s
+2025-09-26 17:35:05 | INFO     | __main__ | 📥 正在批量插入 5 条更新记录...
+2025-09-26 17:35:05 | INFO     | __main__ | ✅ 批量插入成功，5 条，耗时: 0.02s (246 条/秒)
+2025-09-26 17:35:05 | INFO     | __main__ | ✅ 业务系统 'cp_0gj5lj' 同步完成，处理 5 条记录
+2025-09-26 17:35:05 | INFO     | __main__ | ================================================================
+2025-09-26 17:35:05 | INFO     | __main__ | ================================
+2025-09-26 17:35:05 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 17:35:05 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 17:35:05 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 0.26s
+2025-09-26 17:35:05 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 17:35:05 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 5 条字段记录。
+2025-09-26 17:35:05 | INFO     | __main__ | 🔧 开始优化表 data_sets.t_datasets_db_metadata（OPTIMIZE TABLE ... FINAL）...
+2025-09-26 17:35:05 | INFO     | __main__ | ✅ 表 data_sets.t_datasets_db_metadata 优化完成，耗时: 0.09s
+2025-09-26 17:35:05 | INFO     | __main__ | 🔚 脚本总耗时: 4.78 秒
+2025-09-26 17:35:34 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 17:35:34 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.01s）
+2025-09-26 17:35:34 | INFO     | __main__ | ================================
+2025-09-26 17:35:34 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 17:35:34 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 17:35:34 | INFO     | __main__ | ✅ PG 查询完成，获取 92 条字段记录，耗时: 0.29s
+2025-09-26 17:35:34 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 92 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 17:35:34 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 17:35:34 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 17:35:34 | INFO     | __main__ | ✅ 批量查询完成，命中 5 条，总耗时: 0.10s，平均 49 条/秒
+2025-09-26 17:35:34 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 17:35:34 | INFO     | __main__ | ✅ 合并完成，共 5 条，未命中原始记录: 87，耗时: 0.00s
+2025-09-26 17:35:34 | INFO     | __main__ | 📥 正在批量插入 5 条更新记录...
+2025-09-26 17:35:34 | INFO     | __main__ | ✅ 批量插入成功，5 条，耗时: 0.02s (258 条/秒)
+2025-09-26 17:35:34 | INFO     | __main__ | ✅ 业务系统 'cp_0gj5lj' 同步完成，处理 5 条记录
+2025-09-26 17:35:34 | INFO     | __main__ | ================================================================
+2025-09-26 17:35:34 | INFO     | __main__ | ================================
+2025-09-26 17:35:34 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 17:35:34 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 17:35:35 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 0.26s
+2025-09-26 17:35:35 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 17:35:35 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 5 条字段记录。
+2025-09-26 17:35:35 | INFO     | __main__ | 🔧 开始优化表 data_sets.t_datasets_db_metadata（OPTIMIZE TABLE ... FINAL）...
+2025-09-26 17:35:35 | INFO     | __main__ | ✅ 表 data_sets.t_datasets_db_metadata 优化完成，耗时: 0.31s
+2025-09-26 17:35:35 | INFO     | __main__ | 🔚 脚本总耗时: 1.02 秒
+2025-09-26 17:36:31 | INFO     | __main__ | ✅ 读取到 2 个业务系统: ['cp_0gj5lj', '试点数据lh34']
+2025-09-26 17:36:31 | INFO     | __main__ | ✅ 确保 crcs 字段存在（耗时: 0.03s）
+2025-09-26 17:36:31 | INFO     | __main__ | ================================
+2025-09-26 17:36:31 | INFO     | __main__ | 🚀 开始同步业务系统: cp_0gj5lj
+2025-09-26 17:36:31 | INFO     | __main__ | 🔍 从 PG 查询业务系统 'cp_0gj5lj' 的分类分级数据...
+2025-09-26 17:36:31 | INFO     | __main__ | ✅ PG 查询完成，获取 92 条字段记录，耗时: 0.30s
+2025-09-26 17:36:31 | INFO     | __main__ | 🔍 开始批量查询 CK 原始 metadata，共 92 条记录，使用 (bus_system, db_name, ip, table_name, field_name) 作为唯一键
+2025-09-26 17:36:31 | INFO     | __main__ | ✅ 去重后共 92 个唯一字段
+2025-09-26 17:36:31 | INFO     | __main__ | 🔄 分 1 批查询，每批最多 2000 条
+2025-09-26 17:36:31 | INFO     | __main__ | ✅ 批量查询完成，命中 5 条，总耗时: 0.10s，平均 49 条/秒
+2025-09-26 17:36:31 | INFO     | __main__ | 🔄 开始合并新分类数据与原始字段元数据...
+2025-09-26 17:36:31 | INFO     | __main__ | ✅ 合并完成，共 5 条，未命中原始记录: 87，耗时: 0.00s
+2025-09-26 17:36:31 | INFO     | __main__ | 📥 正在批量插入 5 条更新记录...
+2025-09-26 17:36:31 | INFO     | __main__ | ✅ 批量插入成功，5 条，耗时: 0.02s (246 条/秒)
+2025-09-26 17:36:31 | INFO     | __main__ | ✅ 业务系统 'cp_0gj5lj' 同步完成，处理 5 条记录
+2025-09-26 17:36:31 | INFO     | __main__ | ================================================================
+2025-09-26 17:36:31 | INFO     | __main__ | ================================
+2025-09-26 17:36:31 | INFO     | __main__ | 🚀 开始同步业务系统: 试点数据lh34
+2025-09-26 17:36:31 | INFO     | __main__ | 🔍 从 PG 查询业务系统 '试点数据lh34' 的分类分级数据...
+2025-09-26 17:36:32 | INFO     | __main__ | ✅ PG 查询完成，获取 0 条字段记录，耗时: 0.26s
+2025-09-26 17:36:32 | WARNING  | __main__ | 🟡 业务系统 试点数据lh34 在 PG 中无数据，跳过
+2025-09-26 17:36:32 | INFO     | __main__ | 🏁 全部同步任务完成，共处理 5 条字段记录。
+2025-09-26 17:36:32 | INFO     | __main__ | 🔧 开始优化表 data_sets.t_datasets_db_metadata（OPTIMIZE TABLE ... FINAL）...
+2025-09-26 17:36:32 | INFO     | __main__ | ✅ 表 data_sets.t_datasets_db_metadata 优化完成，耗时: 0.10s
+2025-09-26 17:36:32 | INFO     | __main__ | 🔚 脚本总耗时: 0.85 秒

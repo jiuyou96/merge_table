@@ -568,6 +568,7 @@ def main(batch_size: int = 5000):
         if not has_more:
             break
 
+
     # 清理游标文件
     if os.path.exists(CURSOR_FILE):
         os.remove(CURSOR_FILE)

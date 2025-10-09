@@ -23,18 +23,14 @@ ELECTION_STRATEGY = "max_field_count"  # 可选: max_row_count, latest_create_ti
 SOURCE_TABLE = "data_sets.t_datasets_db_table"
 METADATA_TABLE = "data_sets.t_datasets_db_metadata"
 
-# 推荐的查询字段顺序（与 TableRecord 初始化兼容）
-TABLE_RECORD_FIELDS = [
-    "bus_system", "db_name", "db_instance", "db_schema", "table_name",
-    "id", "table_fingerprint", "logical_table_id", "is_master_table",
-    "field_count"  # 按需添加
-]
 
-QUERY_TEMPLATE = """
-SELECT {fields}
-FROM data_sets.t_datasets_db_table
-WHERE logical_table_id IS NULL 
-AND table_fingerprint != ''
-ORDER BY id 
-LIMIT %(limit)s OFFSET %(offset)s
-"""
+
+
+# ----------------------------
+# PostgreSQL 配置
+# ----------------------------
+POSTGRES_HOST = '172.16.121.44'
+POSTGRES_PORT = 5432
+POSTGRES_USER = 'basicframe'
+POSTGRES_PASSWORD = 'TrfIhKg#76'
+POSTGRES_DATABASE = 'resource'
